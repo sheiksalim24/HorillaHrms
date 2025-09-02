@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="HorillaHRMSSmokeTests" verbose="1" preserve-order="true">
+    
+    <parameter name="browser" value="chrome"/>
+    
+    <!-- Smoke Tests - Critical functionality only -->
+    <test name="SmokeTests">
+        <classes>
+            <!-- Basic Login Test -->
+            <class name="com.horilla.automation.tests.LoginTest">
+                <methods>
+                    <include name="testValidLogin"/>
+                </methods>
+            </class>
+            
+            <!-- Dashboard Access -->
+            <class name="com.horilla.automation.tests.RecruitmentDashboardTest">
+                <methods>
+                    <include name="testRecruitmentDashboardDisplay"/>
+                </methods>
+            </class>
+            
+            <!-- Basic Job Creation -->
+            <class name="com.horilla.automation.tests.JobCreationTest">
+                <methods>
+                    <include name="testValidJobCreation"/>
+                </methods>
+            </class>
+            
+            <!-- Basic Candidate Addition -->
+            <class name="com.horilla.automation.tests.CandidateManagementTest">
+                <methods>
+                    <include name="testValidCandidateAddition"/>
+                </methods>
+            </class>
+            
+            <!-- Basic Interview Scheduling -->
+            <class name="com.horilla.automation.tests.InterviewManagementTest">
+                <methods>
+                    <include name="testValidInterviewScheduling"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+</suite>

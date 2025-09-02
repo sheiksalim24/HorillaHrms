@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="HorillaHRMSLoginTestOnly" verbose="1" preserve-order="true">
+    
+    <parameter name="browser" value="chrome"/>
+    
+    <!-- Login Tests Only - For debugging -->
+    <test name="LoginTests">
+        <classes>
+            <class name="com.horilla.automation.tests.LoginTest"/>
+        </classes>
+    </test>
+    
+</suite>

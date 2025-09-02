@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="3" time-out="300000" parallel="tests" data-provider-thread-count="2" name="Failed suite [HorillaHRMSRecruitmentSuite]" verbose="2">
+  <parameter name="page.load.timeout" value="30"/>
+  <parameter name="browser" value="chrome"/>
+  <parameter name="explicit.wait" value="15"/>
+  <parameter name="implicit.wait" value="10"/>
+  <listeners>
+    <listener class-name="org.testng.reporters.EmailableReporter2"/>
+    <listener class-name="org.testng.reporters.FailedReporter"/>
+  </listeners>
+  <test time-out="300000" thread-count="3" parallel="methods" name="InterviewManagementTests(failed)" verbose="2">
+    <groups>
+      <run>
+        <include name="interview-scheduling"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.horilla.automation.tests.InterviewManagementTest">
+        <methods>
+          <include name="testInterviewSchedulingCancel"/>
+          <include name="testVirtualInterviewScheduling"/>
+          <include name="testInterviewReschedule"/>
+          <include name="testValidInterviewScheduling"/>
+          <include name="testInterviewSchedulingWithSampleData"/>
+          <include name="testInPersonInterviewScheduling"/>
+          <include name="testInterviewCancellation"/>
+          <include name="testInterviewSchedulingWithEmptyCandidate"/>
+          <include name="testInterviewFeedbackSubmission"/>
+          <include name="testInterviewSchedulingWithMandatoryFields"/>
+        </methods>
+      </class> <!-- com.horilla.automation.tests.InterviewManagementTest -->
+    </classes>
+  </test> <!-- InterviewManagementTests(failed) -->
+  <test time-out="300000" thread-count="3" parallel="methods" name="LoginTests(failed)" verbose="2">
+    <classes>
+      <class name="com.horilla.automation.tests.LoginTest">
+        <methods>
+          <include name="beforeSuite"/>
+          <include name="beforeMethod"/>
+          <include name="afterMethod"/>
+          <include name="testInvalidLogin"/>
+          <include name="afterSuite"/>
+        </methods>
+      </class> <!-- com.horilla.automation.tests.LoginTest -->
+    </classes>
+  </test> <!-- LoginTests(failed) -->
+</suite> <!-- Failed suite [HorillaHRMSRecruitmentSuite] -->

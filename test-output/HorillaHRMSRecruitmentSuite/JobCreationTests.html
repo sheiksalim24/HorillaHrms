@@ -1,0 +1,998 @@
+<html>
+<head>
+<title>TestNG:  JobCreationTests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>JobCreationTests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>0/0/7</td>
+</tr><tr>
+<td>Started on:</td><td>Sat Aug 30 16:04:41 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>65 seconds (65311 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED CONFIGURATIONS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.setupJobCreationTest()'><b>setupJobCreationTest</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td><div><pre>java.lang.RuntimeException: Job creation setup failed after retry
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:55)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.RuntimeException: Failed to navigate to Recruitment module
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:38)
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:50)
+	... 30 more
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span&gt;...&lt;/span&gt; is not clickable at point (126, 11). Other element would receive the click: &lt;div class=&quot;oh-sidebar__company&quot; style=&quot;padding: 14px&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=139.0.7258.139)
+Build info: version: &apos;4.15.0&apos;, revision: &apos;1d14b5521b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.4&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fc2e0bb8554d9eb0e70c7d6c2f5977d3, clickElement {id=f.AE234D3477153777133D121AF11F5BD1.d.4E71C8ACE43D481F79F5AF9F48F063BC.e.617}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\SHEIKS~1.A\AppData...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61622}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61622/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (fc2e0bb8554d9eb0e70c7d6c2f5977d3)] -&gt; xpath: //span[contains(text(),&apos;Recruitment&apos;)] | //a[contains(@href,&apos;recruitment&apos;)] | //*[contains(text(),&apos;Recruitment&apos;)] | //*[@id=&apos;recruitment-module&apos;] | //li[contains(text(),&apos;Recruitment&apos;)] | //button[contains(text(),&apos;Recruitment&apos;)]]
+Session ID: fc2e0bb8554d9eb0e70c7d6c2f5977d3
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at com.horilla.automation.base.BasePage.click(BasePage.java:44)
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:34)
+	... 31 more
+... Removed 34 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace283968378", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace283968378'><pre>java.lang.RuntimeException: Job creation setup failed after retry
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:55)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:810)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:577)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.RuntimeException: Failed to navigate to Recruitment module
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:38)
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:50)
+	... 30 more
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span&gt;...&lt;/span&gt; is not clickable at point (126, 11). Other element would receive the click: &lt;div class=&quot;oh-sidebar__company&quot; style=&quot;padding: 14px&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=139.0.7258.139)
+Build info: version: &apos;4.15.0&apos;, revision: &apos;1d14b5521b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.4&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fc2e0bb8554d9eb0e70c7d6c2f5977d3, clickElement {id=f.AE234D3477153777133D121AF11F5BD1.d.4E71C8ACE43D481F79F5AF9F48F063BC.e.617}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\SHEIKS~1.A\AppData...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61622}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61622/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (fc2e0bb8554d9eb0e70c7d6c2f5977d3)] -&gt; xpath: //span[contains(text(),&apos;Recruitment&apos;)] | //a[contains(@href,&apos;recruitment&apos;)] | //*[contains(text(),&apos;Recruitment&apos;)] | //*[@id=&apos;recruitment-module&apos;] | //li[contains(text(),&apos;Recruitment&apos;)] | //button[contains(text(),&apos;Recruitment&apos;)]]
+Session ID: fc2e0bb8554d9eb0e70c7d6c2f5977d3
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at com.horilla.automation.base.BasePage.click(BasePage.java:44)
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:34)
+	... 31 more
+</pre></div></td>
+<td>57</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED CONFIGURATIONS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.afterMethod()'><b>afterMethod</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.setupJobCreationTest()'><b>setupJobCreationTest</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.afterMethod()'><b>afterMethod</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.beforeMethod()'><b>beforeMethod</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.beforeMethod()'><b>beforeMethod</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.afterMethod()'><b>afterMethod</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.afterMethod()'><b>afterMethod</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.afterMethod()'><b>afterMethod</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.setupJobCreationTest()'><b>setupJobCreationTest</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.setupJobCreationTest()'><b>setupJobCreationTest</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.afterClass()'><b>afterClass</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.beforeMethod()'><b>beforeMethod</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.beforeMethod()'><b>beforeMethod</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.setupJobCreationTest()'><b>setupJobCreationTest</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.afterMethod()'><b>afterMethod</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.beforeMethod()'><b>beforeMethod</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.setupJobCreationTest()'><b>setupJobCreationTest</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.beforeMethod()'><b>beforeMethod</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.afterMethod()'><b>afterMethod</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.setupJobCreationTest()'><b>setupJobCreationTest</b><br>Test class: com.horilla.automation.tests.JobCreationTest</td>
+<td></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.testJobCreationWithAllFields()'><b>testJobCreationWithAllFields</b><br>Test class: com.horilla.automation.tests.JobCreationTest<br>Test method: Verify job creation with all fields</td>
+<td><div><pre>java.lang.RuntimeException: Job creation setup failed after retry
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:55)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.RuntimeException: Failed to navigate to Recruitment module
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:38)
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:50)
+	... 30 more
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span&gt;...&lt;/span&gt; is not clickable at point (126, 11). Other element would receive the click: &lt;div class=&quot;oh-sidebar__company&quot; style=&quot;padding: 14px&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=139.0.7258.139)
+Build info: version: &apos;4.15.0&apos;, revision: &apos;1d14b5521b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.4&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fc2e0bb8554d9eb0e70c7d6c2f5977d3, clickElement {id=f.AE234D3477153777133D121AF11F5BD1.d.4E71C8ACE43D481F79F5AF9F48F063BC.e.617}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\SHEIKS~1.A\AppData...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61622}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61622/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (fc2e0bb8554d9eb0e70c7d6c2f5977d3)] -&gt; xpath: //span[contains(text(),&apos;Recruitment&apos;)] | //a[contains(@href,&apos;recruitment&apos;)] | //*[contains(text(),&apos;Recruitment&apos;)] | //*[@id=&apos;recruitment-module&apos;] | //li[contains(text(),&apos;Recruitment&apos;)] | //button[contains(text(),&apos;Recruitment&apos;)]]
+Session ID: fc2e0bb8554d9eb0e70c7d6c2f5977d3
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at com.horilla.automation.base.BasePage.click(BasePage.java:44)
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:34)
+	... 31 more
+... Removed 34 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace934288610", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace934288610'><pre>java.lang.RuntimeException: Job creation setup failed after retry
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:55)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:810)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:577)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.RuntimeException: Failed to navigate to Recruitment module
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:38)
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:50)
+	... 30 more
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span&gt;...&lt;/span&gt; is not clickable at point (126, 11). Other element would receive the click: &lt;div class=&quot;oh-sidebar__company&quot; style=&quot;padding: 14px&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=139.0.7258.139)
+Build info: version: &apos;4.15.0&apos;, revision: &apos;1d14b5521b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.4&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fc2e0bb8554d9eb0e70c7d6c2f5977d3, clickElement {id=f.AE234D3477153777133D121AF11F5BD1.d.4E71C8ACE43D481F79F5AF9F48F063BC.e.617}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\SHEIKS~1.A\AppData...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61622}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61622/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (fc2e0bb8554d9eb0e70c7d6c2f5977d3)] -&gt; xpath: //span[contains(text(),&apos;Recruitment&apos;)] | //a[contains(@href,&apos;recruitment&apos;)] | //*[contains(text(),&apos;Recruitment&apos;)] | //*[@id=&apos;recruitment-module&apos;] | //li[contains(text(),&apos;Recruitment&apos;)] | //button[contains(text(),&apos;Recruitment&apos;)]]
+Session ID: fc2e0bb8554d9eb0e70c7d6c2f5977d3
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at com.horilla.automation.base.BasePage.click(BasePage.java:44)
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:34)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.testJobCreationCancel()'><b>testJobCreationCancel</b><br>Test class: com.horilla.automation.tests.JobCreationTest<br>Test method: Verify job creation cancel functionality</td>
+<td><div><pre>java.lang.RuntimeException: Job creation setup failed after retry
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:55)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.RuntimeException: Failed to navigate to Recruitment module
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:38)
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:50)
+	... 30 more
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span&gt;...&lt;/span&gt; is not clickable at point (126, 11). Other element would receive the click: &lt;div class=&quot;oh-sidebar__company&quot; style=&quot;padding: 14px&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=139.0.7258.139)
+Build info: version: &apos;4.15.0&apos;, revision: &apos;1d14b5521b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.4&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fc2e0bb8554d9eb0e70c7d6c2f5977d3, clickElement {id=f.AE234D3477153777133D121AF11F5BD1.d.4E71C8ACE43D481F79F5AF9F48F063BC.e.617}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\SHEIKS~1.A\AppData...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61622}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61622/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (fc2e0bb8554d9eb0e70c7d6c2f5977d3)] -&gt; xpath: //span[contains(text(),&apos;Recruitment&apos;)] | //a[contains(@href,&apos;recruitment&apos;)] | //*[contains(text(),&apos;Recruitment&apos;)] | //*[@id=&apos;recruitment-module&apos;] | //li[contains(text(),&apos;Recruitment&apos;)] | //button[contains(text(),&apos;Recruitment&apos;)]]
+Session ID: fc2e0bb8554d9eb0e70c7d6c2f5977d3
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at com.horilla.automation.base.BasePage.click(BasePage.java:44)
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:34)
+	... 31 more
+... Removed 34 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2062667890", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2062667890'><pre>java.lang.RuntimeException: Job creation setup failed after retry
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:55)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:810)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:577)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.RuntimeException: Failed to navigate to Recruitment module
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:38)
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:50)
+	... 30 more
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span&gt;...&lt;/span&gt; is not clickable at point (126, 11). Other element would receive the click: &lt;div class=&quot;oh-sidebar__company&quot; style=&quot;padding: 14px&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=139.0.7258.139)
+Build info: version: &apos;4.15.0&apos;, revision: &apos;1d14b5521b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.4&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fc2e0bb8554d9eb0e70c7d6c2f5977d3, clickElement {id=f.AE234D3477153777133D121AF11F5BD1.d.4E71C8ACE43D481F79F5AF9F48F063BC.e.617}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\SHEIKS~1.A\AppData...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61622}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61622/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (fc2e0bb8554d9eb0e70c7d6c2f5977d3)] -&gt; xpath: //span[contains(text(),&apos;Recruitment&apos;)] | //a[contains(@href,&apos;recruitment&apos;)] | //*[contains(text(),&apos;Recruitment&apos;)] | //*[@id=&apos;recruitment-module&apos;] | //li[contains(text(),&apos;Recruitment&apos;)] | //button[contains(text(),&apos;Recruitment&apos;)]]
+Session ID: fc2e0bb8554d9eb0e70c7d6c2f5977d3
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at com.horilla.automation.base.BasePage.click(BasePage.java:44)
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:34)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.testJobCreationWithEmptyTitle()'><b>testJobCreationWithEmptyTitle</b><br>Test class: com.horilla.automation.tests.JobCreationTest<br>Test method: Verify job creation with empty job title</td>
+<td><div><pre>java.lang.RuntimeException: Job creation setup failed after retry
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:55)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.RuntimeException: Failed to navigate to Recruitment module
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:38)
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:50)
+	... 30 more
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span&gt;...&lt;/span&gt; is not clickable at point (126, 11). Other element would receive the click: &lt;div class=&quot;oh-sidebar__company&quot; style=&quot;padding: 14px&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=139.0.7258.139)
+Build info: version: &apos;4.15.0&apos;, revision: &apos;1d14b5521b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.4&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fc2e0bb8554d9eb0e70c7d6c2f5977d3, clickElement {id=f.AE234D3477153777133D121AF11F5BD1.d.4E71C8ACE43D481F79F5AF9F48F063BC.e.617}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\SHEIKS~1.A\AppData...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61622}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61622/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (fc2e0bb8554d9eb0e70c7d6c2f5977d3)] -&gt; xpath: //span[contains(text(),&apos;Recruitment&apos;)] | //a[contains(@href,&apos;recruitment&apos;)] | //*[contains(text(),&apos;Recruitment&apos;)] | //*[@id=&apos;recruitment-module&apos;] | //li[contains(text(),&apos;Recruitment&apos;)] | //button[contains(text(),&apos;Recruitment&apos;)]]
+Session ID: fc2e0bb8554d9eb0e70c7d6c2f5977d3
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at com.horilla.automation.base.BasePage.click(BasePage.java:44)
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:34)
+	... 31 more
+... Removed 34 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2040477002", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2040477002'><pre>java.lang.RuntimeException: Job creation setup failed after retry
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:55)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:810)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:577)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.RuntimeException: Failed to navigate to Recruitment module
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:38)
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:50)
+	... 30 more
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span&gt;...&lt;/span&gt; is not clickable at point (126, 11). Other element would receive the click: &lt;div class=&quot;oh-sidebar__company&quot; style=&quot;padding: 14px&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=139.0.7258.139)
+Build info: version: &apos;4.15.0&apos;, revision: &apos;1d14b5521b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.4&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fc2e0bb8554d9eb0e70c7d6c2f5977d3, clickElement {id=f.AE234D3477153777133D121AF11F5BD1.d.4E71C8ACE43D481F79F5AF9F48F063BC.e.617}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\SHEIKS~1.A\AppData...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61622}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61622/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (fc2e0bb8554d9eb0e70c7d6c2f5977d3)] -&gt; xpath: //span[contains(text(),&apos;Recruitment&apos;)] | //a[contains(@href,&apos;recruitment&apos;)] | //*[contains(text(),&apos;Recruitment&apos;)] | //*[@id=&apos;recruitment-module&apos;] | //li[contains(text(),&apos;Recruitment&apos;)] | //button[contains(text(),&apos;Recruitment&apos;)]]
+Session ID: fc2e0bb8554d9eb0e70c7d6c2f5977d3
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at com.horilla.automation.base.BasePage.click(BasePage.java:44)
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:34)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.testJobCreationWithPublish()'><b>testJobCreationWithPublish</b><br>Test class: com.horilla.automation.tests.JobCreationTest<br>Test method: Verify job creation with publish option</td>
+<td><div><pre>java.lang.RuntimeException: Job creation setup failed after retry
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:55)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.RuntimeException: Failed to navigate to Recruitment module
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:38)
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:50)
+	... 30 more
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span&gt;...&lt;/span&gt; is not clickable at point (126, 11). Other element would receive the click: &lt;div class=&quot;oh-sidebar__company&quot; style=&quot;padding: 14px&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=139.0.7258.139)
+Build info: version: &apos;4.15.0&apos;, revision: &apos;1d14b5521b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.4&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fc2e0bb8554d9eb0e70c7d6c2f5977d3, clickElement {id=f.AE234D3477153777133D121AF11F5BD1.d.4E71C8ACE43D481F79F5AF9F48F063BC.e.617}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\SHEIKS~1.A\AppData...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61622}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61622/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (fc2e0bb8554d9eb0e70c7d6c2f5977d3)] -&gt; xpath: //span[contains(text(),&apos;Recruitment&apos;)] | //a[contains(@href,&apos;recruitment&apos;)] | //*[contains(text(),&apos;Recruitment&apos;)] | //*[@id=&apos;recruitment-module&apos;] | //li[contains(text(),&apos;Recruitment&apos;)] | //button[contains(text(),&apos;Recruitment&apos;)]]
+Session ID: fc2e0bb8554d9eb0e70c7d6c2f5977d3
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at com.horilla.automation.base.BasePage.click(BasePage.java:44)
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:34)
+	... 31 more
+... Removed 34 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1313359405", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1313359405'><pre>java.lang.RuntimeException: Job creation setup failed after retry
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:55)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:810)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:577)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.RuntimeException: Failed to navigate to Recruitment module
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:38)
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:50)
+	... 30 more
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span&gt;...&lt;/span&gt; is not clickable at point (126, 11). Other element would receive the click: &lt;div class=&quot;oh-sidebar__company&quot; style=&quot;padding: 14px&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=139.0.7258.139)
+Build info: version: &apos;4.15.0&apos;, revision: &apos;1d14b5521b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.4&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fc2e0bb8554d9eb0e70c7d6c2f5977d3, clickElement {id=f.AE234D3477153777133D121AF11F5BD1.d.4E71C8ACE43D481F79F5AF9F48F063BC.e.617}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\SHEIKS~1.A\AppData...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61622}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61622/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (fc2e0bb8554d9eb0e70c7d6c2f5977d3)] -&gt; xpath: //span[contains(text(),&apos;Recruitment&apos;)] | //a[contains(@href,&apos;recruitment&apos;)] | //*[contains(text(),&apos;Recruitment&apos;)] | //*[@id=&apos;recruitment-module&apos;] | //li[contains(text(),&apos;Recruitment&apos;)] | //button[contains(text(),&apos;Recruitment&apos;)]]
+Session ID: fc2e0bb8554d9eb0e70c7d6c2f5977d3
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at com.horilla.automation.base.BasePage.click(BasePage.java:44)
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:34)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.testJobCreationWithSampleData()'><b>testJobCreationWithSampleData</b><br>Test class: com.horilla.automation.tests.JobCreationTest<br>Test method: Verify job creation with sample data</td>
+<td><div><pre>java.lang.RuntimeException: Job creation setup failed after retry
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:55)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.RuntimeException: Failed to navigate to Recruitment module
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:38)
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:50)
+	... 30 more
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span&gt;...&lt;/span&gt; is not clickable at point (126, 11). Other element would receive the click: &lt;div class=&quot;oh-sidebar__company&quot; style=&quot;padding: 14px&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=139.0.7258.139)
+Build info: version: &apos;4.15.0&apos;, revision: &apos;1d14b5521b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.4&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fc2e0bb8554d9eb0e70c7d6c2f5977d3, clickElement {id=f.AE234D3477153777133D121AF11F5BD1.d.4E71C8ACE43D481F79F5AF9F48F063BC.e.617}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\SHEIKS~1.A\AppData...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61622}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61622/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (fc2e0bb8554d9eb0e70c7d6c2f5977d3)] -&gt; xpath: //span[contains(text(),&apos;Recruitment&apos;)] | //a[contains(@href,&apos;recruitment&apos;)] | //*[contains(text(),&apos;Recruitment&apos;)] | //*[@id=&apos;recruitment-module&apos;] | //li[contains(text(),&apos;Recruitment&apos;)] | //button[contains(text(),&apos;Recruitment&apos;)]]
+Session ID: fc2e0bb8554d9eb0e70c7d6c2f5977d3
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at com.horilla.automation.base.BasePage.click(BasePage.java:44)
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:34)
+	... 31 more
+... Removed 34 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1438764761", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1438764761'><pre>java.lang.RuntimeException: Job creation setup failed after retry
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:55)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:810)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:577)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.RuntimeException: Failed to navigate to Recruitment module
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:38)
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:50)
+	... 30 more
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span&gt;...&lt;/span&gt; is not clickable at point (126, 11). Other element would receive the click: &lt;div class=&quot;oh-sidebar__company&quot; style=&quot;padding: 14px&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=139.0.7258.139)
+Build info: version: &apos;4.15.0&apos;, revision: &apos;1d14b5521b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.4&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fc2e0bb8554d9eb0e70c7d6c2f5977d3, clickElement {id=f.AE234D3477153777133D121AF11F5BD1.d.4E71C8ACE43D481F79F5AF9F48F063BC.e.617}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\SHEIKS~1.A\AppData...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61622}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61622/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (fc2e0bb8554d9eb0e70c7d6c2f5977d3)] -&gt; xpath: //span[contains(text(),&apos;Recruitment&apos;)] | //a[contains(@href,&apos;recruitment&apos;)] | //*[contains(text(),&apos;Recruitment&apos;)] | //*[@id=&apos;recruitment-module&apos;] | //li[contains(text(),&apos;Recruitment&apos;)] | //button[contains(text(),&apos;Recruitment&apos;)]]
+Session ID: fc2e0bb8554d9eb0e70c7d6c2f5977d3
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at com.horilla.automation.base.BasePage.click(BasePage.java:44)
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:34)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.testJobCreationWithMandatoryFields()'><b>testJobCreationWithMandatoryFields</b><br>Test class: com.horilla.automation.tests.JobCreationTest<br>Test method: Verify job creation with mandatory fields only</td>
+<td><div><pre>java.lang.RuntimeException: Job creation setup failed after retry
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:55)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.RuntimeException: Failed to navigate to Recruitment module
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:38)
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:50)
+	... 30 more
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span&gt;...&lt;/span&gt; is not clickable at point (126, 11). Other element would receive the click: &lt;div class=&quot;oh-sidebar__company&quot; style=&quot;padding: 14px&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=139.0.7258.139)
+Build info: version: &apos;4.15.0&apos;, revision: &apos;1d14b5521b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.4&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fc2e0bb8554d9eb0e70c7d6c2f5977d3, clickElement {id=f.AE234D3477153777133D121AF11F5BD1.d.4E71C8ACE43D481F79F5AF9F48F063BC.e.617}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\SHEIKS~1.A\AppData...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61622}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61622/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (fc2e0bb8554d9eb0e70c7d6c2f5977d3)] -&gt; xpath: //span[contains(text(),&apos;Recruitment&apos;)] | //a[contains(@href,&apos;recruitment&apos;)] | //*[contains(text(),&apos;Recruitment&apos;)] | //*[@id=&apos;recruitment-module&apos;] | //li[contains(text(),&apos;Recruitment&apos;)] | //button[contains(text(),&apos;Recruitment&apos;)]]
+Session ID: fc2e0bb8554d9eb0e70c7d6c2f5977d3
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at com.horilla.automation.base.BasePage.click(BasePage.java:44)
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:34)
+	... 31 more
+... Removed 34 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace776919575", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace776919575'><pre>java.lang.RuntimeException: Job creation setup failed after retry
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:55)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:810)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:577)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.RuntimeException: Failed to navigate to Recruitment module
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:38)
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:50)
+	... 30 more
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span&gt;...&lt;/span&gt; is not clickable at point (126, 11). Other element would receive the click: &lt;div class=&quot;oh-sidebar__company&quot; style=&quot;padding: 14px&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=139.0.7258.139)
+Build info: version: &apos;4.15.0&apos;, revision: &apos;1d14b5521b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.4&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fc2e0bb8554d9eb0e70c7d6c2f5977d3, clickElement {id=f.AE234D3477153777133D121AF11F5BD1.d.4E71C8ACE43D481F79F5AF9F48F063BC.e.617}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\SHEIKS~1.A\AppData...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61622}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61622/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (fc2e0bb8554d9eb0e70c7d6c2f5977d3)] -&gt; xpath: //span[contains(text(),&apos;Recruitment&apos;)] | //a[contains(@href,&apos;recruitment&apos;)] | //*[contains(text(),&apos;Recruitment&apos;)] | //*[@id=&apos;recruitment-module&apos;] | //li[contains(text(),&apos;Recruitment&apos;)] | //button[contains(text(),&apos;Recruitment&apos;)]]
+Session ID: fc2e0bb8554d9eb0e70c7d6c2f5977d3
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at com.horilla.automation.base.BasePage.click(BasePage.java:44)
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:34)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+<tr>
+<td title='com.horilla.automation.tests.JobCreationTest.testValidJobCreation()'><b>testValidJobCreation</b><br>Test class: com.horilla.automation.tests.JobCreationTest<br>Test method: Verify job creation with valid data</td>
+<td><div><pre>java.lang.RuntimeException: Job creation setup failed after retry
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:55)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.RuntimeException: Failed to navigate to Recruitment module
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:38)
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:50)
+	... 30 more
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span&gt;...&lt;/span&gt; is not clickable at point (126, 11). Other element would receive the click: &lt;div class=&quot;oh-sidebar__company&quot; style=&quot;padding: 14px&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=139.0.7258.139)
+Build info: version: &apos;4.15.0&apos;, revision: &apos;1d14b5521b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.4&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fc2e0bb8554d9eb0e70c7d6c2f5977d3, clickElement {id=f.AE234D3477153777133D121AF11F5BD1.d.4E71C8ACE43D481F79F5AF9F48F063BC.e.617}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\SHEIKS~1.A\AppData...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61622}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61622/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (fc2e0bb8554d9eb0e70c7d6c2f5977d3)] -&gt; xpath: //span[contains(text(),&apos;Recruitment&apos;)] | //a[contains(@href,&apos;recruitment&apos;)] | //*[contains(text(),&apos;Recruitment&apos;)] | //*[@id=&apos;recruitment-module&apos;] | //li[contains(text(),&apos;Recruitment&apos;)] | //button[contains(text(),&apos;Recruitment&apos;)]]
+Session ID: fc2e0bb8554d9eb0e70c7d6c2f5977d3
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at com.horilla.automation.base.BasePage.click(BasePage.java:44)
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:34)
+	... 31 more
+... Removed 34 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace685438214", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace685438214'><pre>java.lang.RuntimeException: Job creation setup failed after retry
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:55)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:810)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:577)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.RuntimeException: Failed to navigate to Recruitment module
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:38)
+	at com.horilla.automation.tests.JobCreationTest.setupJobCreationTest(JobCreationTest.java:50)
+	... 30 more
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span&gt;...&lt;/span&gt; is not clickable at point (126, 11). Other element would receive the click: &lt;div class=&quot;oh-sidebar__company&quot; style=&quot;padding: 14px&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=139.0.7258.139)
+Build info: version: &apos;4.15.0&apos;, revision: &apos;1d14b5521b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.4&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fc2e0bb8554d9eb0e70c7d6c2f5977d3, clickElement {id=f.AE234D3477153777133D121AF11F5BD1.d.4E71C8ACE43D481F79F5AF9F48F063BC.e.617}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\SHEIKS~1.A\AppData...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61622}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61622/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (fc2e0bb8554d9eb0e70c7d6c2f5977d3)] -&gt; xpath: //span[contains(text(),&apos;Recruitment&apos;)] | //a[contains(@href,&apos;recruitment&apos;)] | //*[contains(text(),&apos;Recruitment&apos;)] | //*[@id=&apos;recruitment-module&apos;] | //li[contains(text(),&apos;Recruitment&apos;)] | //button[contains(text(),&apos;Recruitment&apos;)]]
+Session ID: fc2e0bb8554d9eb0e70c7d6c2f5977d3
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at com.horilla.automation.base.BasePage.click(BasePage.java:44)
+	at com.horilla.automation.pages.DashboardPage.clickRecruitmentModule(DashboardPage.java:34)
+	... 31 more
+</pre></div></td>
+<td>0</td>
+<td>com.horilla.automation.tests.JobCreationTest@2f6e28bc</td></tr>
+</table><p>
+</body>
+</html>

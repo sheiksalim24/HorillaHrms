@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="HorillaHRMSRecruitmentSuite" verbose="2" 
+       parallel="tests" thread-count="3" 
+       preserve-order="false" data-provider-thread-count="2"
+       time-out="300000">
+
+    <!-- Global Parameters -->
+    <parameter name="browser" value="chrome" />
+    <parameter name="implicit.wait" value="10" />
+    <parameter name="explicit.wait" value="15" />
+    <parameter name="page.load.timeout" value="30" />
+    
+    <!-- Listeners for better reporting -->
+    <listeners>
+        <listener class-name="com.horilla.automation.utils.TestListener"/>
+        <listener class-name="org.testng.reporters.EmailableReporter2"/>
+        <listener class-name="org.testng.reporters.FailedReporter"/>
+    </listeners>
+
+    <!-- Smoke Tests - Critical functionality -->
+    <test name="SmokeTests" preserve-order="true">
+        <classes>
+            <class name="com.horilla.automation.tests.LoginTest">
+                <methods>
+                    <include name="testValidLogin" />
+                </methods>
+            </class>
+            <class name="com.horilla.automation.tests.RecruitmentDashboardTest">
+                <methods>
+                    <include name="testRecruitmentDashboardDisplay" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- Login Tests - Fast execution with parallel methods -->
+    <test name="LoginTests" parallel="methods" thread-count="2">
+        <classes>
+            <class name="com.horilla.automation.tests.LoginTest">
+                <methods>
+                    <include name="testValidLogin" />
+                    <include name="testInvalidLogin" />
+                    <include name="testEmptyCredentialsLogin" />
+                    <include name="testLoginWithSpecificData" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- Dashboard Navigation Tests - Optimized grouping -->
+    <test name="DashboardNavigationTests" parallel="methods" thread-count="2">
+        <groups>
+            <define name="navigation">
+                <include name="tab-navigation"/>
+                <include name="button-actions"/>
+            </define>
+            <define name="dashboard-features">
+                <include name="statistics"/>
+                <include name="search"/>
+            </define>
+            <run>
+                <include name="navigation"/>
+                <include name="dashboard-features"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.horilla.automation.tests.RecruitmentDashboardTest">
+                <methods>
+                    <include name="testRecruitmentDashboardDisplay" />
+                    <include name="testJobPositionsTabNavigation" />
+                    <include name="testCandidatesTabNavigation" />
+                    <include name="testInterviewsTabNavigation" />
+                    <include name="testCreateJobButton" />
+                    <include name="testAddCandidateButton" />
+                    <include name="testDashboardStatistics" />
+                    <include name="testSearchFunctionality" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- Job Management Tests - Priority-based execution -->
+    <test name="JobManagementTests" parallel="methods" thread-count="2">
+        <groups>
+            <define name="job-crud">
+                <include name="job-creation"/>
+                <include name="job-validation"/>
+            </define>
+            <run>
+                <include name="job-crud"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.horilla.automation.tests.JobCreationTest">
+                <methods>
+                    <include name="testValidJobCreation" />
+                    <include name="testJobCreationWithMandatoryFields" />
+                    <include name="testJobCreationWithEmptyTitle" />
+                    <include name="testJobCreationCancel" />
+                    <include name="testJobCreationWithSampleData" />
+                    <include name="testJobCreationWithPublish" />
+                    <include name="testJobCreationWithAllFields" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- Candidate Management Tests -->
+    <test name="CandidateManagementTests" parallel="methods" thread-count="2">
+        <groups>
+            <define name="candidate-operations">
+                <include name="candidate-crud"/>
+                <include name="candidate-search"/>
+            </define>
+            <run>
+                <include name="candidate-operations"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.horilla.automation.tests.CandidateManagementTest">
+                <methods>
+                    <include name="testValidCandidateAddition" />
+                    <include name="testCandidateAdditionWithMandatoryFields" />
+                    <include name="testCandidateAdditionWithInvalidEmail" />
+                    <include name="testCandidateAdditionWithEmptyFields" />
+                    <include name="testCandidateAdditionWithSampleData" />
+                    <include name="testCandidateAdditionWithAllFields" />
+                    <include name="testCandidateSearch" />
+                    <include name="testCandidateFilterByJob" />
+                    <include name="testScheduleInterview" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- Interview Management Tests -->
+    <test name="InterviewManagementTests" parallel="methods" thread-count="2">
+        <groups>
+            <define name="interview-scheduling">
+                <include name="interview-crud"/>
+                <include name="interview-types"/>
+            </define>
+            <run>
+                <include name="interview-scheduling"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.horilla.automation.tests.InterviewManagementTest">
+                <methods>
+                    <include name="testValidInterviewScheduling" />
+                    <include name="testInterviewSchedulingWithMandatoryFields" />
+                    <include name="testInterviewSchedulingWithEmptyCandidate" />
+                    <include name="testInterviewSchedulingCancel" />
+                    <include name="testInterviewSchedulingWithSampleData" />
+                    <include name="testVirtualInterviewScheduling" />
+                    <include name="testInPersonInterviewScheduling" />
+                    <include name="testInterviewFeedbackSubmission" />
+                    <include name="testInterviewReschedule" />
+                    <include name="testInterviewCancellation" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- Regression Tests - Full suite with reduced thread count -->
+    <test name="RegressionTests" enabled="false" parallel="classes" thread-count="2">
+        <classes>
+            <class name="com.horilla.automation.tests.LoginTest" />
+            <class name="com.horilla.automation.tests.RecruitmentDashboardTest" />
+            <class name="com.horilla.automation.tests.JobCreationTest" />
+            <class name="com.horilla.automation.tests.CandidateManagementTest" />
+            <class name="com.horilla.automation.tests.InterviewManagementTest" />
+        </classes>
+    </test>
+</suite>

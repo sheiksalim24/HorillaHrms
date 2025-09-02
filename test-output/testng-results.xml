@@ -1,0 +1,670 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="40" passed="29" failed="11" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-01T13:22:03 IST" name="HorillaHRMSRecruitmentSuite" finished-at="2025-09-01T13:24:00 IST" duration-ms="117128">
+    <groups>
+    </groups>
+    <test started-at="2025-09-01T13:22:03 IST" name="DashboardNavigationTests" finished-at="2025-09-01T13:22:05 IST" duration-ms="2148">
+      <class name="com.horilla.automation.tests.RecruitmentDashboardTest">
+        <test-method signature="testJobPositionsTabNavigation()[pri:2, instance:com.horilla.automation.tests.RecruitmentDashboardTest@1d0d6318]" started-at="2025-09-01T13:22:03 IST" name="testJobPositionsTabNavigation" description="Verify navigation to job positions tab" finished-at="2025-09-01T13:22:03 IST" duration-ms="33" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testJobPositionsTabNavigation -->
+        <test-method signature="testRecruitmentDashboardDisplay()[pri:1, instance:com.horilla.automation.tests.RecruitmentDashboardTest@1d0d6318]" started-at="2025-09-01T13:22:03 IST" name="testRecruitmentDashboardDisplay" description="Verify recruitment dashboard is displayed" finished-at="2025-09-01T13:22:03 IST" duration-ms="28" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRecruitmentDashboardDisplay -->
+        <test-method signature="testCandidatesTabNavigation()[pri:3, instance:com.horilla.automation.tests.RecruitmentDashboardTest@1d0d6318]" started-at="2025-09-01T13:22:03 IST" name="testCandidatesTabNavigation" description="Verify navigation to candidates tab" finished-at="2025-09-01T13:22:03 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCandidatesTabNavigation -->
+        <test-method signature="testInterviewsTabNavigation()[pri:4, instance:com.horilla.automation.tests.RecruitmentDashboardTest@1d0d6318]" started-at="2025-09-01T13:22:03 IST" name="testInterviewsTabNavigation" description="Verify navigation to interviews tab" finished-at="2025-09-01T13:22:03 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInterviewsTabNavigation -->
+        <test-method signature="testCreateJobButton()[pri:5, instance:com.horilla.automation.tests.RecruitmentDashboardTest@1d0d6318]" started-at="2025-09-01T13:22:03 IST" name="testCreateJobButton" description="Verify create job button functionality" finished-at="2025-09-01T13:22:03 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateJobButton -->
+        <test-method signature="testAddCandidateButton()[pri:6, instance:com.horilla.automation.tests.RecruitmentDashboardTest@1d0d6318]" started-at="2025-09-01T13:22:03 IST" name="testAddCandidateButton" description="Verify add candidate button functionality" finished-at="2025-09-01T13:22:03 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddCandidateButton -->
+        <test-method signature="testDashboardStatistics()[pri:7, instance:com.horilla.automation.tests.RecruitmentDashboardTest@1d0d6318]" started-at="2025-09-01T13:22:03 IST" name="testDashboardStatistics" description="Verify dashboard statistics display" finished-at="2025-09-01T13:22:05 IST" duration-ms="2004" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDashboardStatistics -->
+        <test-method signature="testSearchFunctionality()[pri:8, instance:com.horilla.automation.tests.RecruitmentDashboardTest@1d0d6318]" started-at="2025-09-01T13:22:03 IST" name="testSearchFunctionality" description="Verify search functionality" finished-at="2025-09-01T13:22:03 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchFunctionality -->
+      </class> <!-- com.horilla.automation.tests.RecruitmentDashboardTest -->
+    </test> <!-- DashboardNavigationTests -->
+    <test started-at="2025-09-01T13:22:05 IST" name="JobManagementTests" finished-at="2025-09-01T13:22:05 IST" duration-ms="40">
+      <class name="com.horilla.automation.tests.JobCreationTest">
+        <test-method signature="testJobCreationWithMandatoryFields()[pri:2, instance:com.horilla.automation.tests.JobCreationTest@4351c8c3]" started-at="2025-09-01T13:22:05 IST" name="testJobCreationWithMandatoryFields" description="Verify job creation with mandatory fields only" finished-at="2025-09-01T13:22:05 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testJobCreationWithMandatoryFields -->
+        <test-method signature="testValidJobCreation()[pri:1, instance:com.horilla.automation.tests.JobCreationTest@4351c8c3]" started-at="2025-09-01T13:22:05 IST" name="testValidJobCreation" description="Verify job creation with valid data" finished-at="2025-09-01T13:22:05 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidJobCreation -->
+        <test-method signature="testJobCreationWithEmptyTitle()[pri:3, instance:com.horilla.automation.tests.JobCreationTest@4351c8c3]" started-at="2025-09-01T13:22:05 IST" name="testJobCreationWithEmptyTitle" description="Verify job creation with empty job title" finished-at="2025-09-01T13:22:05 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testJobCreationWithEmptyTitle -->
+        <test-method signature="testJobCreationCancel()[pri:4, instance:com.horilla.automation.tests.JobCreationTest@4351c8c3]" started-at="2025-09-01T13:22:05 IST" name="testJobCreationCancel" description="Verify job creation cancel functionality" finished-at="2025-09-01T13:22:05 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testJobCreationCancel -->
+        <test-method signature="testJobCreationWithPublish()[pri:5, instance:com.horilla.automation.tests.JobCreationTest@4351c8c3]" started-at="2025-09-01T13:22:05 IST" name="testJobCreationWithPublish" description="Verify job creation with publish option" finished-at="2025-09-01T13:22:05 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testJobCreationWithPublish -->
+        <test-method signature="testJobCreationWithSampleData()[pri:5, instance:com.horilla.automation.tests.JobCreationTest@4351c8c3]" started-at="2025-09-01T13:22:05 IST" name="testJobCreationWithSampleData" description="Verify job creation with sample data" finished-at="2025-09-01T13:22:05 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testJobCreationWithSampleData -->
+        <test-method signature="testJobCreationWithAllFields()[pri:6, instance:com.horilla.automation.tests.JobCreationTest@4351c8c3]" started-at="2025-09-01T13:22:05 IST" name="testJobCreationWithAllFields" description="Verify job creation with all fields" finished-at="2025-09-01T13:22:05 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testJobCreationWithAllFields -->
+      </class> <!-- com.horilla.automation.tests.JobCreationTest -->
+    </test> <!-- JobManagementTests -->
+    <test started-at="2025-09-01T13:22:05 IST" name="CandidateManagementTests" finished-at="2025-09-01T13:22:06 IST" duration-ms="416">
+      <class name="com.horilla.automation.tests.CandidateManagementTest">
+        <test-method signature="testCandidateAdditionWithMandatoryFields()[pri:2, instance:com.horilla.automation.tests.CandidateManagementTest@2a2c13a8]" started-at="2025-09-01T13:22:05 IST" name="testCandidateAdditionWithMandatoryFields" description="Verify candidate addition with mandatory fields only" finished-at="2025-09-01T13:22:06 IST" duration-ms="110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCandidateAdditionWithMandatoryFields -->
+        <test-method signature="testValidCandidateAddition()[pri:1, instance:com.horilla.automation.tests.CandidateManagementTest@2a2c13a8]" started-at="2025-09-01T13:22:05 IST" name="testValidCandidateAddition" description="Verify candidate addition with valid data" finished-at="2025-09-01T13:22:06 IST" duration-ms="217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidCandidateAddition -->
+        <test-method signature="testCandidateAdditionWithInvalidEmail()[pri:3, instance:com.horilla.automation.tests.CandidateManagementTest@2a2c13a8]" started-at="2025-09-01T13:22:06 IST" name="testCandidateAdditionWithInvalidEmail" description="Verify candidate addition with invalid email" finished-at="2025-09-01T13:22:06 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCandidateAdditionWithInvalidEmail -->
+        <test-method signature="testCandidateAdditionWithEmptyFields()[pri:4, instance:com.horilla.automation.tests.CandidateManagementTest@2a2c13a8]" started-at="2025-09-01T13:22:06 IST" name="testCandidateAdditionWithEmptyFields" description="Verify candidate addition with empty required fields" finished-at="2025-09-01T13:22:06 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCandidateAdditionWithEmptyFields -->
+        <test-method signature="testCandidateAdditionWithAllFields()[pri:5, instance:com.horilla.automation.tests.CandidateManagementTest@2a2c13a8]" started-at="2025-09-01T13:22:06 IST" name="testCandidateAdditionWithAllFields" description="Verify candidate addition with all fields" finished-at="2025-09-01T13:22:06 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCandidateAdditionWithAllFields -->
+        <test-method signature="testCandidateAdditionWithSampleData()[pri:5, instance:com.horilla.automation.tests.CandidateManagementTest@2a2c13a8]" started-at="2025-09-01T13:22:06 IST" name="testCandidateAdditionWithSampleData" description="Verify candidate addition with sample data" finished-at="2025-09-01T13:22:06 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCandidateAdditionWithSampleData -->
+        <test-method signature="testCandidateSearch()[pri:6, instance:com.horilla.automation.tests.CandidateManagementTest@2a2c13a8]" started-at="2025-09-01T13:22:06 IST" name="testCandidateSearch" description="Verify candidate search functionality" finished-at="2025-09-01T13:22:06 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCandidateSearch -->
+        <test-method signature="testCandidateFilterByJob()[pri:7, instance:com.horilla.automation.tests.CandidateManagementTest@2a2c13a8]" started-at="2025-09-01T13:22:06 IST" name="testCandidateFilterByJob" description="Verify candidate filter by job" finished-at="2025-09-01T13:22:06 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCandidateFilterByJob -->
+        <test-method signature="testScheduleInterview()[pri:8, instance:com.horilla.automation.tests.CandidateManagementTest@2a2c13a8]" started-at="2025-09-01T13:22:06 IST" name="testScheduleInterview" description="Verify schedule interview functionality" finished-at="2025-09-01T13:22:06 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testScheduleInterview -->
+      </class> <!-- com.horilla.automation.tests.CandidateManagementTest -->
+    </test> <!-- CandidateManagementTests -->
+    <test started-at="2025-09-01T13:22:06 IST" name="InterviewManagementTests" finished-at="2025-09-01T13:22:06 IST" duration-ms="459">
+      <class name="com.horilla.automation.tests.RecruitmentDashboardTest">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:com.horilla.automation.tests.RecruitmentDashboardTest@736d6a5c]" started-at="2025-09-01T13:22:03 IST" name="beforeSuite" finished-at="2025-09-01T13:22:03 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:com.horilla.automation.tests.RecruitmentDashboardTest@736d6a5c]" started-at="2025-09-01T13:24:01 IST" name="afterSuite" finished-at="2025-09-01T13:24:01 IST" duration-ms="89" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- com.horilla.automation.tests.RecruitmentDashboardTest -->
+      <class name="com.horilla.automation.tests.LoginTest">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:com.horilla.automation.tests.LoginTest@62f68dff]" started-at="2025-09-01T13:22:03 IST" name="beforeSuite" finished-at="2025-09-01T13:22:03 IST" duration-ms="416" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:com.horilla.automation.tests.LoginTest@62f68dff]" started-at="2025-09-01T13:24:00 IST" name="afterSuite" finished-at="2025-09-01T13:24:01 IST" duration-ms="1113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- com.horilla.automation.tests.LoginTest -->
+      <class name="com.horilla.automation.tests.InterviewManagementTest">
+        <test-method signature="testInterviewSchedulingWithMandatoryFields()[pri:2, instance:com.horilla.automation.tests.InterviewManagementTest@655f7ea]" started-at="2025-09-01T13:22:06 IST" name="testInterviewSchedulingWithMandatoryFields" description="Verify interview scheduling with mandatory fields" finished-at="2025-09-01T13:22:06 IST" duration-ms="156" status="FAIL">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()" because "this.interviewPage" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()" because "this.interviewPage" is null
+at com.horilla.automation.tests.InterviewManagementTest.testInterviewSchedulingWithMandatoryFields(InterviewManagementTest.java:123)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInterviewSchedulingWithMandatoryFields -->
+        <test-method signature="testValidInterviewScheduling()[pri:1, instance:com.horilla.automation.tests.InterviewManagementTest@655f7ea]" started-at="2025-09-01T13:22:06 IST" name="testValidInterviewScheduling" description="Verify interview scheduling with valid data" finished-at="2025-09-01T13:22:06 IST" duration-ms="155" status="FAIL">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()" because "this.interviewPage" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()" because "this.interviewPage" is null
+at com.horilla.automation.tests.InterviewManagementTest.testValidInterviewScheduling(InterviewManagementTest.java:102)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidInterviewScheduling -->
+        <test-method signature="testInterviewSchedulingWithEmptyCandidate()[pri:3, instance:com.horilla.automation.tests.InterviewManagementTest@655f7ea]" started-at="2025-09-01T13:22:06 IST" name="testInterviewSchedulingWithEmptyCandidate" description="Verify interview scheduling with empty candidate" finished-at="2025-09-01T13:22:06 IST" duration-ms="2" status="FAIL">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()" because "this.interviewPage" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()" because "this.interviewPage" is null
+at com.horilla.automation.tests.InterviewManagementTest.testInterviewSchedulingWithEmptyCandidate(InterviewManagementTest.java:140)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInterviewSchedulingWithEmptyCandidate -->
+        <test-method signature="testInterviewSchedulingCancel()[pri:4, instance:com.horilla.automation.tests.InterviewManagementTest@655f7ea]" started-at="2025-09-01T13:22:06 IST" name="testInterviewSchedulingCancel" description="Verify interview scheduling cancel functionality" finished-at="2025-09-01T13:22:06 IST" duration-ms="14" status="FAIL">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()" because "this.interviewPage" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()" because "this.interviewPage" is null
+at com.horilla.automation.tests.InterviewManagementTest.testInterviewSchedulingCancel(InterviewManagementTest.java:156)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInterviewSchedulingCancel -->
+        <test-method signature="testInterviewSchedulingWithSampleData()[pri:5, instance:com.horilla.automation.tests.InterviewManagementTest@655f7ea]" started-at="2025-09-01T13:22:06 IST" name="testInterviewSchedulingWithSampleData" description="Verify interview scheduling with sample data" finished-at="2025-09-01T13:22:06 IST" duration-ms="8" status="FAIL">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()" because "this.interviewPage" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()" because "this.interviewPage" is null
+at com.horilla.automation.tests.InterviewManagementTest.testInterviewSchedulingWithSampleData(InterviewManagementTest.java:167)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInterviewSchedulingWithSampleData -->
+        <test-method signature="testVirtualInterviewScheduling()[pri:5, instance:com.horilla.automation.tests.InterviewManagementTest@655f7ea]" started-at="2025-09-01T13:22:06 IST" name="testVirtualInterviewScheduling" description="Verify interview scheduling with virtual meeting" finished-at="2025-09-01T13:22:06 IST" duration-ms="5" status="FAIL">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()" because "this.interviewPage" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()" because "this.interviewPage" is null
+at com.horilla.automation.tests.InterviewManagementTest.testVirtualInterviewScheduling(InterviewManagementTest.java:180)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVirtualInterviewScheduling -->
+        <test-method signature="testInPersonInterviewScheduling()[pri:6, instance:com.horilla.automation.tests.InterviewManagementTest@655f7ea]" started-at="2025-09-01T13:22:06 IST" name="testInPersonInterviewScheduling" description="Verify interview scheduling with in-person meeting" finished-at="2025-09-01T13:22:06 IST" duration-ms="8" status="FAIL">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()" because "this.interviewPage" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()" because "this.interviewPage" is null
+at com.horilla.automation.tests.InterviewManagementTest.testInPersonInterviewScheduling(InterviewManagementTest.java:201)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInPersonInterviewScheduling -->
+        <test-method signature="testInterviewFeedbackSubmission()[pri:7, instance:com.horilla.automation.tests.InterviewManagementTest@655f7ea]" started-at="2025-09-01T13:22:06 IST" name="testInterviewFeedbackSubmission" description="Verify interview feedback submission" finished-at="2025-09-01T13:22:06 IST" duration-ms="3" status="FAIL">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "com.horilla.automation.pages.InterviewPage.getInterviewCount()" because "this.interviewPage" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "com.horilla.automation.pages.InterviewPage.getInterviewCount()" because "this.interviewPage" is null
+at com.horilla.automation.tests.InterviewManagementTest.testInterviewFeedbackSubmission(InterviewManagementTest.java:221)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInterviewFeedbackSubmission -->
+        <test-method signature="testInterviewReschedule()[pri:8, instance:com.horilla.automation.tests.InterviewManagementTest@655f7ea]" started-at="2025-09-01T13:22:06 IST" name="testInterviewReschedule" description="Verify interview reschedule functionality" finished-at="2025-09-01T13:22:06 IST" duration-ms="3" status="FAIL">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "com.horilla.automation.pages.InterviewPage.getInterviewCount()" because "this.interviewPage" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "com.horilla.automation.pages.InterviewPage.getInterviewCount()" because "this.interviewPage" is null
+at com.horilla.automation.tests.InterviewManagementTest.testInterviewReschedule(InterviewManagementTest.java:242)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInterviewReschedule -->
+        <test-method signature="testInterviewCancellation()[pri:9, instance:com.horilla.automation.tests.InterviewManagementTest@655f7ea]" started-at="2025-09-01T13:22:06 IST" name="testInterviewCancellation" description="Verify interview cancellation" finished-at="2025-09-01T13:22:06 IST" duration-ms="77" status="FAIL">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "com.horilla.automation.pages.InterviewPage.getInterviewCount()" because "this.interviewPage" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "com.horilla.automation.pages.InterviewPage.getInterviewCount()" because "this.interviewPage" is null
+at com.horilla.automation.tests.InterviewManagementTest.testInterviewCancellation(InterviewManagementTest.java:261)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInterviewCancellation -->
+      </class> <!-- com.horilla.automation.tests.InterviewManagementTest -->
+    </test> <!-- InterviewManagementTests -->
+    <test started-at="2025-09-01T13:22:03 IST" name="LoginTests" finished-at="2025-09-01T13:23:12 IST" duration-ms="68919">
+      <class name="com.horilla.automation.tests.LoginTest">
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:com.horilla.automation.tests.LoginTest@62f68dff]" started-at="2025-09-01T13:22:03 IST" name="beforeMethod" finished-at="2025-09-01T13:22:11 IST" duration-ms="7349" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.horilla.automation.tests.LoginTest.testValidLogin()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:com.horilla.automation.tests.LoginTest@62f68dff]" started-at="2025-09-01T13:22:03 IST" name="beforeMethod" finished-at="2025-09-01T13:22:11 IST" duration-ms="7355" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.horilla.automation.tests.LoginTest.testInvalidLogin()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="testValidLogin()[pri:1, instance:com.horilla.automation.tests.LoginTest@62f68dff]" started-at="2025-09-01T13:22:11 IST" name="testValidLogin" description="Verify successful login with valid credentials" finished-at="2025-09-01T13:22:14 IST" duration-ms="3340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method signature="testInvalidLogin()[pri:2, instance:com.horilla.automation.tests.LoginTest@62f68dff]" started-at="2025-09-01T13:22:11 IST" name="testInvalidLogin" description="Verify login fails with invalid credentials" finished-at="2025-09-01T13:23:11 IST" duration-ms="60942" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Login should fail with invalid credentials expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Login should fail with invalid credentials expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.horilla.automation.tests.LoginTest.testInvalidLogin(LoginTest.java:43)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidLogin -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:com.horilla.automation.tests.LoginTest@62f68dff]" started-at="2025-09-01T13:22:14 IST" name="afterMethod" finished-at="2025-09-01T13:22:14 IST" duration-ms="399" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testValidLogin status=SUCCESS method=LoginTest.testValidLogin()[pri:1, instance:com.horilla.automation.tests.LoginTest@62f68dff] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:com.horilla.automation.tests.LoginTest@62f68dff]" started-at="2025-09-01T13:22:14 IST" name="beforeMethod" finished-at="2025-09-01T13:22:16 IST" duration-ms="1903" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.horilla.automation.tests.LoginTest.testEmptyCredentialsLogin()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="testEmptyCredentialsLogin()[pri:3, instance:com.horilla.automation.tests.LoginTest@62f68dff]" started-at="2025-09-01T13:22:16 IST" name="testEmptyCredentialsLogin" description="Verify login with empty credentials" finished-at="2025-09-01T13:22:20 IST" duration-ms="3484" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyCredentialsLogin -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:com.horilla.automation.tests.LoginTest@62f68dff]" started-at="2025-09-01T13:22:20 IST" name="afterMethod" finished-at="2025-09-01T13:22:21 IST" duration-ms="1340" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testEmptyCredentialsLogin status=SUCCESS method=LoginTest.testEmptyCredentialsLogin()[pri:3, instance:com.horilla.automation.tests.LoginTest@62f68dff] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:com.horilla.automation.tests.LoginTest@62f68dff]" started-at="2025-09-01T13:22:21 IST" name="beforeMethod" finished-at="2025-09-01T13:22:25 IST" duration-ms="3606" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.horilla.automation.tests.LoginTest.testLoginWithSpecificData()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="testLoginWithSpecificData()[pri:4, instance:com.horilla.automation.tests.LoginTest@62f68dff]" started-at="2025-09-01T13:22:25 IST" name="testLoginWithSpecificData" description="Verify login with specific test data" finished-at="2025-09-01T13:23:00 IST" duration-ms="35781" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithSpecificData -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:com.horilla.automation.tests.LoginTest@62f68dff]" started-at="2025-09-01T13:23:00 IST" name="afterMethod" finished-at="2025-09-01T13:23:11 IST" duration-ms="10571" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginWithSpecificData status=SUCCESS method=LoginTest.testLoginWithSpecificData()[pri:4, instance:com.horilla.automation.tests.LoginTest@62f68dff] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:com.horilla.automation.tests.LoginTest@62f68dff]" started-at="2025-09-01T13:23:11 IST" name="afterMethod" finished-at="2025-09-01T13:23:12 IST" duration-ms="536" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInvalidLogin status=FAILURE method=LoginTest.testInvalidLogin()[pri:2, instance:com.horilla.automation.tests.LoginTest@62f68dff] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+      </class> <!-- com.horilla.automation.tests.LoginTest -->
+    </test> <!-- LoginTests -->
+    <test started-at="2025-09-01T13:22:03 IST" name="SmokeTests" finished-at="2025-09-01T13:24:00 IST" duration-ms="117128">
+      <class name="com.horilla.automation.tests.RecruitmentDashboardTest">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:com.horilla.automation.tests.RecruitmentDashboardTest@736d6a5c]" started-at="2025-09-01T13:22:03 IST" name="beforeClass" finished-at="2025-09-01T13:22:11 IST" duration-ms="7462" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:com.horilla.automation.tests.RecruitmentDashboardTest@736d6a5c]" started-at="2025-09-01T13:22:11 IST" name="beforeMethod" finished-at="2025-09-01T13:22:11 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.horilla.automation.tests.RecruitmentDashboardTest.testRecruitmentDashboardDisplay()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="setupDashboardTest()[pri:0, instance:com.horilla.automation.tests.RecruitmentDashboardTest@736d6a5c]" started-at="2025-09-01T13:22:11 IST" name="setupDashboardTest" finished-at="2025-09-01T13:23:44 IST" duration-ms="93393" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupDashboardTest -->
+        <test-method signature="testRecruitmentDashboardDisplay()[pri:1, instance:com.horilla.automation.tests.RecruitmentDashboardTest@736d6a5c]" started-at="2025-09-01T13:23:44 IST" name="testRecruitmentDashboardDisplay" description="Verify recruitment dashboard is displayed" finished-at="2025-09-01T13:23:44 IST" duration-ms="217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRecruitmentDashboardDisplay -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:com.horilla.automation.tests.RecruitmentDashboardTest@736d6a5c]" started-at="2025-09-01T13:23:44 IST" name="afterMethod" finished-at="2025-09-01T13:23:44 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testRecruitmentDashboardDisplay status=SUCCESS method=RecruitmentDashboardTest.testRecruitmentDashboardDisplay()[pri:1, instance:com.horilla.automation.tests.RecruitmentDashboardTest@736d6a5c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:com.horilla.automation.tests.RecruitmentDashboardTest@736d6a5c]" started-at="2025-09-01T13:23:44 IST" name="afterClass" finished-at="2025-09-01T13:23:44 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- com.horilla.automation.tests.RecruitmentDashboardTest -->
+      <class name="com.horilla.automation.tests.LoginTest">
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:com.horilla.automation.tests.LoginTest@485e36bc]" started-at="2025-09-01T13:23:44 IST" name="beforeMethod" finished-at="2025-09-01T13:23:46 IST" duration-ms="2159" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.horilla.automation.tests.LoginTest.testValidLogin()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="testValidLogin()[pri:1, instance:com.horilla.automation.tests.LoginTest@485e36bc]" started-at="2025-09-01T13:23:46 IST" name="testValidLogin" description="Verify successful login with valid credentials" finished-at="2025-09-01T13:24:00 IST" duration-ms="13815" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:com.horilla.automation.tests.LoginTest@485e36bc]" started-at="2025-09-01T13:24:00 IST" name="afterMethod" finished-at="2025-09-01T13:24:00 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testValidLogin status=SUCCESS method=LoginTest.testValidLogin()[pri:1, instance:com.horilla.automation.tests.LoginTest@485e36bc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+      </class> <!-- com.horilla.automation.tests.LoginTest -->
+    </test> <!-- SmokeTests -->
+  </suite> <!-- HorillaHRMSRecruitmentSuite -->
+</testng-results>

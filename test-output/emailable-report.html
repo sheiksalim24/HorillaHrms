@@ -1,0 +1,291 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "https://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<title>TestNG Report</title>
+<style type="text/css">table {margin-bottom:10px;border-collapse:collapse;empty-cells:show}th,td {border:1px solid #009;padding:.25em .5em}th {vertical-align:bottom}td {vertical-align:top}table a {font-weight:bold}.stripe td {background-color: #E6EBF9}.num {text-align:right}.passedodd td {background-color: #3F3}.passedeven td {background-color: #0A0}.skippedodd td {background-color: #DDD}.skippedeven td {background-color: #CCC}.failedodd td,.attn {background-color: #F33}.failedeven td,.stripe .attn {background-color: #D00}.stacktrace {white-space:pre;font-family:monospace}.totop {font-size:85%;text-align:center;border-bottom:2px solid #000}.invisible {display:none}</style>
+</head>
+<body>
+<table>
+<tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
+<tr><th colspan="8">HorillaHRMSRecruitmentSuite</th></tr>
+<tr><td><a href="#t0">DashboardNavigationTests</a></td><td class="num">8</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">2,148</td><td>dashboard-features, navigation, search, tab-navigation, button-actions, statistics</td><td></td></tr>
+<tr class="stripe"><td><a href="#t1">JobManagementTests</a></td><td class="num">7</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">40</td><td>job-creation, job-validation, job-crud</td><td></td></tr>
+<tr><td><a href="#t2">CandidateManagementTests</a></td><td class="num">9</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">416</td><td>candidate-search, candidate-operations, candidate-crud</td><td></td></tr>
+<tr class="stripe"><td><a href="#t3">InterviewManagementTests</a></td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num attn">10</td><td class="num">459</td><td>interview-types, interview-scheduling, interview-crud</td><td></td></tr>
+<tr><td><a href="#t4">LoginTests</a></td><td class="num">3</td><td class="num">0</td><td class="num">0</td><td class="num attn">1</td><td class="num">68,919</td><td></td><td></td></tr>
+<tr class="stripe"><td><a href="#t5">SmokeTests</a></td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">117,128</td><td></td><td></td></tr>
+<tr><th>Total</th><th class="num">29</th><th class="num">0</th><th class="num">0</th><th class="num attn">11</th><th class="num">189,110</th><th colspan="2"></th></tr>
+</table>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">HorillaHRMSRecruitmentSuite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">DashboardNavigationTests &#8212; passed</th></tr><tr class="passedeven"><td rowspan="8">com.horilla.automation.tests.RecruitmentDashboardTest</td><td><a href="#m0">testAddCandidateButton</a></td><td rowspan="1">1756713123709</td><td rowspan="1">4</td></tr><tr class="passedeven"><td><a href="#m1">testCandidatesTabNavigation</a></td><td rowspan="1">1756713123699</td><td rowspan="1">4</td></tr><tr class="passedeven"><td><a href="#m2">testCreateJobButton</a></td><td rowspan="1">1756713123708</td><td rowspan="1">3</td></tr><tr class="passedeven"><td><a href="#m3">testDashboardStatistics</a></td><td rowspan="1">1756713123717</td><td rowspan="1">2004</td></tr><tr class="passedeven"><td><a href="#m4">testInterviewsTabNavigation</a></td><td rowspan="1">1756713123700</td><td rowspan="1">6</td></tr><tr class="passedeven"><td><a href="#m5">testJobPositionsTabNavigation</a></td><td rowspan="1">1756713123661</td><td rowspan="1">33</td></tr><tr class="passedeven"><td><a href="#m6">testRecruitmentDashboardDisplay</a></td><td rowspan="1">1756713123661</td><td rowspan="1">28</td></tr><tr class="passedeven"><td><a href="#m7">testSearchFunctionality</a></td><td rowspan="1">1756713123718</td><td rowspan="1">5</td></tr></tbody>
+<tbody id="t1"><tr><th colspan="4">JobManagementTests &#8212; passed</th></tr><tr class="passedeven"><td rowspan="7">com.horilla.automation.tests.JobCreationTest</td><td><a href="#m8">testJobCreationCancel</a></td><td rowspan="1">1756713125773</td><td rowspan="1">7</td></tr><tr class="passedeven"><td><a href="#m9">testJobCreationWithAllFields</a></td><td rowspan="1">1756713125787</td><td rowspan="1">4</td></tr><tr class="passedeven"><td><a href="#m10">testJobCreationWithEmptyTitle</a></td><td rowspan="1">1756713125770</td><td rowspan="1">5</td></tr><tr class="passedeven"><td><a href="#m11">testJobCreationWithMandatoryFields</a></td><td rowspan="1">1756713125761</td><td rowspan="1">6</td></tr><tr class="passedeven"><td><a href="#m12">testJobCreationWithPublish</a></td><td rowspan="1">1756713125782</td><td rowspan="1">3</td></tr><tr class="passedeven"><td><a href="#m13">testJobCreationWithSampleData</a></td><td rowspan="1">1756713125786</td><td rowspan="1">4</td></tr><tr class="passedeven"><td><a href="#m14">testValidJobCreation</a></td><td rowspan="1">1756713125761</td><td rowspan="1">6</td></tr></tbody>
+<tbody id="t2"><tr><th colspan="4">CandidateManagementTests &#8212; passed</th></tr><tr class="passedeven"><td rowspan="9">com.horilla.automation.tests.CandidateManagementTest</td><td><a href="#m15">testCandidateAdditionWithAllFields</a></td><td rowspan="1">1756713126193</td><td rowspan="1">2</td></tr><tr class="passedeven"><td><a href="#m16">testCandidateAdditionWithEmptyFields</a></td><td rowspan="1">1756713126187</td><td rowspan="1">3</td></tr><tr class="passedeven"><td><a href="#m17">testCandidateAdditionWithInvalidEmail</a></td><td rowspan="1">1756713126182</td><td rowspan="1">6</td></tr><tr class="passedeven"><td><a href="#m18">testCandidateAdditionWithMandatoryFields</a></td><td rowspan="1">1756713125953</td><td rowspan="1">110</td></tr><tr class="passedeven"><td><a href="#m19">testCandidateAdditionWithSampleData</a></td><td rowspan="1">1756713126198</td><td rowspan="1">2</td></tr><tr class="passedeven"><td><a href="#m20">testCandidateFilterByJob</a></td><td rowspan="1">1756713126212</td><td rowspan="1">2</td></tr><tr class="passedeven"><td><a href="#m21">testCandidateSearch</a></td><td rowspan="1">1756713126207</td><td rowspan="1">3</td></tr><tr class="passedeven"><td><a href="#m22">testScheduleInterview</a></td><td rowspan="1">1756713126216</td><td rowspan="1">2</td></tr><tr class="passedeven"><td><a href="#m23">testValidCandidateAddition</a></td><td rowspan="1">1756713125964</td><td rowspan="1">217</td></tr></tbody>
+<tbody id="t3"><tr><th colspan="4">InterviewManagementTests &#8212; failed</th></tr><tr class="failedeven"><td rowspan="10">com.horilla.automation.tests.InterviewManagementTest</td><td><a href="#m24">testInPersonInterviewScheduling</a></td><td rowspan="1">1756713126500</td><td rowspan="1">8</td></tr><tr class="failedeven"><td><a href="#m25">testInterviewCancellation</a></td><td rowspan="1">1756713126513</td><td rowspan="1">77</td></tr><tr class="failedeven"><td><a href="#m26">testInterviewFeedbackSubmission</a></td><td rowspan="1">1756713126507</td><td rowspan="1">3</td></tr><tr class="failedeven"><td><a href="#m27">testInterviewReschedule</a></td><td rowspan="1">1756713126511</td><td rowspan="1">3</td></tr><tr class="failedeven"><td><a href="#m28">testInterviewSchedulingCancel</a></td><td rowspan="1">1756713126479</td><td rowspan="1">14</td></tr><tr class="failedeven"><td><a href="#m29">testInterviewSchedulingWithEmptyCandidate</a></td><td rowspan="1">1756713126470</td><td rowspan="1">2</td></tr><tr class="failedeven"><td><a href="#m30">testInterviewSchedulingWithMandatoryFields</a></td><td rowspan="1">1756713126310</td><td rowspan="1">156</td></tr><tr class="failedeven"><td><a href="#m31">testInterviewSchedulingWithSampleData</a></td><td rowspan="1">1756713126485</td><td rowspan="1">8</td></tr><tr class="failedeven"><td><a href="#m32">testValidInterviewScheduling</a></td><td rowspan="1">1756713126311</td><td rowspan="1">155</td></tr><tr class="failedeven"><td><a href="#m33">testVirtualInterviewScheduling</a></td><td rowspan="1">1756713126498</td><td rowspan="1">5</td></tr></tbody>
+<tbody id="t4"><tr><th colspan="4">LoginTests &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">com.horilla.automation.tests.LoginTest</td><td><a href="#m34">testInvalidLogin</a></td><td rowspan="1">1756713131016</td><td rowspan="1">60942</td></tr><tr><th colspan="4">LoginTests &#8212; passed</th></tr><tr class="passedeven"><td rowspan="3">com.horilla.automation.tests.LoginTest</td><td><a href="#m35">testEmptyCredentialsLogin</a></td><td rowspan="1">1756713136658</td><td rowspan="1">3484</td></tr><tr class="passedeven"><td><a href="#m36">testLoginWithSpecificData</a></td><td rowspan="1">1756713145094</td><td rowspan="1">35781</td></tr><tr class="passedeven"><td><a href="#m37">testValidLogin</a></td><td rowspan="1">1756713131011</td><td rowspan="1">3340</td></tr></tbody>
+<tbody id="t5"><tr><th colspan="4">SmokeTests &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">com.horilla.automation.tests.LoginTest</td><td><a href="#m38">testValidLogin</a></td><td rowspan="1">1756713226884</td><td rowspan="1">13815</td></tr><tr class="passedodd"><td rowspan="1">com.horilla.automation.tests.RecruitmentDashboardTest</td><td><a href="#m39">testRecruitmentDashboardDisplay</a></td><td rowspan="1">1756713224493</td><td rowspan="1">217</td></tr></tbody>
+</table>
+<h2>DashboardNavigationTests</h2><h3 id="m0">com.horilla.automation.tests.RecruitmentDashboardTest#testAddCandidateButton</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">com.horilla.automation.tests.RecruitmentDashboardTest#testCandidatesTabNavigation</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">com.horilla.automation.tests.RecruitmentDashboardTest#testCreateJobButton</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">com.horilla.automation.tests.RecruitmentDashboardTest#testDashboardStatistics</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">com.horilla.automation.tests.RecruitmentDashboardTest#testInterviewsTabNavigation</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">com.horilla.automation.tests.RecruitmentDashboardTest#testJobPositionsTabNavigation</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">com.horilla.automation.tests.RecruitmentDashboardTest#testRecruitmentDashboardDisplay</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">com.horilla.automation.tests.RecruitmentDashboardTest#testSearchFunctionality</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>JobManagementTests</h2><h3 id="m8">com.horilla.automation.tests.JobCreationTest#testJobCreationCancel</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">com.horilla.automation.tests.JobCreationTest#testJobCreationWithAllFields</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">com.horilla.automation.tests.JobCreationTest#testJobCreationWithEmptyTitle</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m11">com.horilla.automation.tests.JobCreationTest#testJobCreationWithMandatoryFields</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m12">com.horilla.automation.tests.JobCreationTest#testJobCreationWithPublish</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m13">com.horilla.automation.tests.JobCreationTest#testJobCreationWithSampleData</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m14">com.horilla.automation.tests.JobCreationTest#testValidJobCreation</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>CandidateManagementTests</h2><h3 id="m15">com.horilla.automation.tests.CandidateManagementTest#testCandidateAdditionWithAllFields</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m16">com.horilla.automation.tests.CandidateManagementTest#testCandidateAdditionWithEmptyFields</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m17">com.horilla.automation.tests.CandidateManagementTest#testCandidateAdditionWithInvalidEmail</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m18">com.horilla.automation.tests.CandidateManagementTest#testCandidateAdditionWithMandatoryFields</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m19">com.horilla.automation.tests.CandidateManagementTest#testCandidateAdditionWithSampleData</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m20">com.horilla.automation.tests.CandidateManagementTest#testCandidateFilterByJob</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m21">com.horilla.automation.tests.CandidateManagementTest#testCandidateSearch</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m22">com.horilla.automation.tests.CandidateManagementTest#testScheduleInterview</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m23">com.horilla.automation.tests.CandidateManagementTest#testValidCandidateAddition</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>InterviewManagementTests</h2><h3 id="m24">com.horilla.automation.tests.InterviewManagementTest#testInPersonInterviewScheduling</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NullPointerException: Cannot invoke &quot;com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()&quot; because &quot;this.interviewPage&quot; is null
+	at com.horilla.automation.tests.InterviewManagementTest.testInPersonInterviewScheduling(InterviewManagementTest.java:201)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+	at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+	at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m25">com.horilla.automation.tests.InterviewManagementTest#testInterviewCancellation</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NullPointerException: Cannot invoke &quot;com.horilla.automation.pages.InterviewPage.getInterviewCount()&quot; because &quot;this.interviewPage&quot; is null
+	at com.horilla.automation.tests.InterviewManagementTest.testInterviewCancellation(InterviewManagementTest.java:261)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+	at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+	at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m26">com.horilla.automation.tests.InterviewManagementTest#testInterviewFeedbackSubmission</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NullPointerException: Cannot invoke &quot;com.horilla.automation.pages.InterviewPage.getInterviewCount()&quot; because &quot;this.interviewPage&quot; is null
+	at com.horilla.automation.tests.InterviewManagementTest.testInterviewFeedbackSubmission(InterviewManagementTest.java:221)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+	at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+	at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m27">com.horilla.automation.tests.InterviewManagementTest#testInterviewReschedule</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NullPointerException: Cannot invoke &quot;com.horilla.automation.pages.InterviewPage.getInterviewCount()&quot; because &quot;this.interviewPage&quot; is null
+	at com.horilla.automation.tests.InterviewManagementTest.testInterviewReschedule(InterviewManagementTest.java:242)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+	at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+	at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m28">com.horilla.automation.tests.InterviewManagementTest#testInterviewSchedulingCancel</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NullPointerException: Cannot invoke &quot;com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()&quot; because &quot;this.interviewPage&quot; is null
+	at com.horilla.automation.tests.InterviewManagementTest.testInterviewSchedulingCancel(InterviewManagementTest.java:156)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+	at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+	at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m29">com.horilla.automation.tests.InterviewManagementTest#testInterviewSchedulingWithEmptyCandidate</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NullPointerException: Cannot invoke &quot;com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()&quot; because &quot;this.interviewPage&quot; is null
+	at com.horilla.automation.tests.InterviewManagementTest.testInterviewSchedulingWithEmptyCandidate(InterviewManagementTest.java:140)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+	at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+	at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m30">com.horilla.automation.tests.InterviewManagementTest#testInterviewSchedulingWithMandatoryFields</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NullPointerException: Cannot invoke &quot;com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()&quot; because &quot;this.interviewPage&quot; is null
+	at com.horilla.automation.tests.InterviewManagementTest.testInterviewSchedulingWithMandatoryFields(InterviewManagementTest.java:123)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+	at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+	at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m31">com.horilla.automation.tests.InterviewManagementTest#testInterviewSchedulingWithSampleData</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NullPointerException: Cannot invoke &quot;com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()&quot; because &quot;this.interviewPage&quot; is null
+	at com.horilla.automation.tests.InterviewManagementTest.testInterviewSchedulingWithSampleData(InterviewManagementTest.java:167)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+	at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+	at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m32">com.horilla.automation.tests.InterviewManagementTest#testValidInterviewScheduling</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NullPointerException: Cannot invoke &quot;com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()&quot; because &quot;this.interviewPage&quot; is null
+	at com.horilla.automation.tests.InterviewManagementTest.testValidInterviewScheduling(InterviewManagementTest.java:102)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+	at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+	at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m33">com.horilla.automation.tests.InterviewManagementTest#testVirtualInterviewScheduling</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NullPointerException: Cannot invoke &quot;com.horilla.automation.pages.InterviewPage.clickScheduleInterviewButton()&quot; because &quot;this.interviewPage&quot; is null
+	at com.horilla.automation.tests.InterviewManagementTest.testVirtualInterviewScheduling(InterviewManagementTest.java:180)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+	at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+	at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>LoginTests</h2><h3 id="m34">com.horilla.automation.tests.LoginTest#testInvalidLogin</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Login should fail with invalid credentials expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.horilla.automation.tests.LoginTest.testInvalidLogin(LoginTest.java:43)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+	at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+	at org.testng.internal.invokers.InvokeMethodRunnable.run(InvokeMethodRunnable.java:33)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeoutWithNoExecutor(MethodInvocationHelper.java:345)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeWithTimeout(MethodInvocationHelper.java:301)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:673)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m35">com.horilla.automation.tests.LoginTest#testEmptyCredentialsLogin</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m36">com.horilla.automation.tests.LoginTest#testLoginWithSpecificData</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m37">com.horilla.automation.tests.LoginTest#testValidLogin</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>SmokeTests</h2><h3 id="m38">com.horilla.automation.tests.LoginTest#testValidLogin</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m39">com.horilla.automation.tests.RecruitmentDashboardTest#testRecruitmentDashboardDisplay</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+</body>
+</html>

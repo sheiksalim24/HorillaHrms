@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="HorillaHRMSParallelSuite" verbose="1" parallel="tests" thread-count="3">
+    
+    <parameter name="browser" value="chrome"/>
+    
+    <listeners>
+        <listener class-name="com.horilla.automation.utils.TestListener"/>
+    </listeners>
+    
+    <!-- Login Tests - Thread 1 -->
+    <test name="LoginTests">
+        <classes>
+            <class name="com.horilla.automation.tests.LoginTest"/>
+        </classes>
+    </test>
+    
+    <!-- Dashboard Tests - Thread 2 -->
+    <test name="DashboardTests">
+        <classes>
+            <class name="com.horilla.automation.tests.RecruitmentDashboardTest"/>
+        </classes>
+    </test>
+    
+    <!-- Job Creation Tests - Thread 3 -->
+    <test name="JobCreationTests">
+        <classes>
+            <class name="com.horilla.automation.tests.JobCreationTest"/>
+        </classes>
+    </test>
+    
+    <!-- Candidate Tests - Thread 1 (reused) -->
+    <test name="CandidateTests">
+        <classes>
+            <class name="com.horilla.automation.tests.CandidateManagementTest"/>
+        </classes>
+    </test>
+    
+    <!-- Interview Tests - Thread 2 (reused) -->
+    <test name="InterviewTests">
+        <classes>
+            <class name="com.horilla.automation.tests.InterviewManagementTest"/>
+        </classes>
+    </test>
+    
+</suite>
